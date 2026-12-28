@@ -110,6 +110,190 @@
     "EG3",
     "EG4"
    ]
+  },
+  {
+   "schema_version": "nm-debrief-v1",
+   "mission_id": "erdos738-2026-12",
+   "pod": "DEBRIEF-math-erdos738",
+   "audience": "briefing",
+   "created_by": "DEBRIEF/tools/watch_external.py",
+   "created_at": "2026-12-28T16:44:44Z",
+   "provenance": {
+    "source": "public data of the Palomar registry, google-deepmind/formal-conjectures and the erdosproblems.com database"
+   },
+   "cycle": "external-2026-12-28",
+   "dated": "2026-12-28",
+   "kind": "replay",
+   "by": null,
+   "preregistered": {
+    "question": "What do other registries show about this claim today?",
+    "rule": "status read from each registry's public data, pinned by commit or entry id; no new checking",
+    "predictions": [],
+    "commit": null,
+    "before_data": false
+   },
+   "outcome": {
+    "verdict": "admitted",
+    "numbers": {
+     "external": {
+      "palomar": {
+       "status": "registered",
+       "entries": [
+        {
+         "id": "PALOMAR-2026-12-16-000053",
+         "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-16-000053",
+         "title": "A proof of the Gyárfás-Sumner-conjecture",
+         "repository": "RaphaelSteiner21/gyarfas-sumner",
+         "commit": "403d60e417e1c7c0c7c25b18bb2e7962ab4c2104",
+         "published_at": "2026-12-16T17:44:10Z",
+         "authors": [
+          "Jedrzej Hodor",
+          "Freddie Illingworth",
+          "Piotr Micek",
+          "Raphael Steiner"
+         ],
+         "status": "registered",
+         "pinned_here": true,
+         "trust_level": "high",
+         "kernels": [
+          "con-ron",
+          "nanoda"
+         ],
+         "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+        },
+        {
+         "id": "PALOMAR-2026-12-19-000233",
+         "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000233",
+         "title": "Erdős Problem #738 (JSP-000606): de Bruijn–Erdős Compactness Bridge",
+         "repository": "dumbjack/erdos-738-lean",
+         "commit": "c01d2030ce6c7541d08bf26ab0b5e8411e1a5fff",
+         "published_at": "2026-12-19T17:02:34Z",
+         "authors": [
+          "Hong Haomiao"
+         ],
+         "status": "registered",
+         "pinned_here": true,
+         "trust_level": "high",
+         "kernels": [
+          "con-ron",
+          "nanoda"
+         ],
+         "statement_review": "codex:gpt-6.2-sol (outcome neutral)"
+        }
+       ],
+       "searched": "data.palomar-registry.org by problem number and pinned repositories, 2026-12-28",
+       "id": "PALOMAR-2026-12-16-000053",
+       "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-16-000053",
+       "repository": "RaphaelSteiner21/gyarfas-sumner",
+       "claimant": "Jedrzej Hodor, Freddie Illingworth, Piotr Micek, Raphael Steiner"
+      },
+      "formal_conjectures": {
+       "main_statement": "solved",
+       "formal_proof_linked": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000233",
+       "url": "https://github.com/google-deepmind/formal-conjectures/blob/da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b/FormalConjectures/ErdosProblems/738.lean",
+       "commit": "da9f6a1dcda4660d6cc8ef39a3e896ea1f84fd6b"
+      },
+      "erdosproblems": {
+       "state": "open (Lean)",
+       "source": "https://github.com/teorth/erdosproblems/blob/9c09064096492e8d02dd03cc5cb7240816b99094/data/problems.yaml",
+       "commit": "9c09064096492e8d02dd03cc5cb7240816b99094"
+      }
+     }
+    }
+   },
+   "spoken": "What other registries showed on 2026-12-28. Palomar: Jedrzej Hodor, Freddie Illingworth, Piotr Micek, Raphael Steiner's formalisation registered 2026-12-16 (PALOMAR-2026-12-16-000053); Hong Haomiao's formalisation registered 2026-12-19 (PALOMAR-2026-12-19-000233). DeepMind formal-conjectures: main statement marked solved, linking a formal proof. erdosproblems.com: status open (Lean). None of these is a named human reading of the statement.",
+   "finding_ids": [],
+   "gap_ids": []
+  },
+  {
+   "schema_version": "nm-debrief-v1",
+   "mission_id": "erdos738-2026-12",
+   "pod": "DEBRIEF-math-erdos738",
+   "audience": "briefing",
+   "created_by": "DEBRIEF/tools/watch_external.py",
+   "created_at": "2026-12-28T16:44:44Z",
+   "provenance": {
+    "source": "Palomar registry entry PALOMAR-2026-12-16-000053 (public data); recorded from public data, not submitted to this repository"
+   },
+   "kind": "rerun",
+   "cycle": "palomar-2026-12-16-000053",
+   "dated": "2026-12-16",
+   "by": "Palomar registry",
+   "preregistered": {
+    "question": "Does the formalisation prove its stated theorem, checked apart from its author?",
+    "rule": "Palomar's published policy: Comparator separates statement from proof; the exported proof is replayed through independent kernels; a language model judges the statement",
+    "predictions": [],
+    "commit": null,
+    "before_data": false,
+    "results": [
+     "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-16-000053"
+    ]
+   },
+   "outcome": {
+    "verdict": "confirmed",
+    "numbers": {
+     "palomar_id": "PALOMAR-2026-12-16-000053",
+     "repository": "RaphaelSteiner21/gyarfas-sumner",
+     "commit": "403d60e417e1c7c0c7c25b18bb2e7962ab4c2104",
+     "kernels": [
+      "con-ron",
+      "nanoda"
+     ],
+     "trust_level": "high",
+     "statement_review": "codex:gpt-6.2-sol (outcome neutral)",
+     "human_review": false
+    }
+   },
+   "spoken": "The Palomar registry registered Jedrzej Hodor, Freddie Illingworth, Piotr Micek, Raphael Steiner's formalisation (RaphaelSteiner21/gyarfas-sumner) after replaying its proof through independent kernels; a language model judged the statement. This repository is pinned in this record. It is a machine check by a party other than the author, not a human reading of the statement.",
+   "finding_ids": [],
+   "gap_ids": [
+    "EG1"
+   ]
+  },
+  {
+   "schema_version": "nm-debrief-v1",
+   "mission_id": "erdos738-2026-12",
+   "pod": "DEBRIEF-math-erdos738",
+   "audience": "briefing",
+   "created_by": "DEBRIEF/tools/watch_external.py",
+   "created_at": "2026-12-28T16:44:44Z",
+   "provenance": {
+    "source": "Palomar registry entry PALOMAR-2026-12-19-000233 (public data); recorded from public data, not submitted to this repository"
+   },
+   "kind": "rerun",
+   "cycle": "palomar-2026-12-19-000233",
+   "dated": "2026-12-19",
+   "by": "Palomar registry",
+   "preregistered": {
+    "question": "Does the formalisation prove its stated theorem, checked apart from its author?",
+    "rule": "Palomar's published policy: Comparator separates statement from proof; the exported proof is replayed through independent kernels; a language model judges the statement",
+    "predictions": [],
+    "commit": null,
+    "before_data": false,
+    "results": [
+     "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000233"
+    ]
+   },
+   "outcome": {
+    "verdict": "confirmed",
+    "numbers": {
+     "palomar_id": "PALOMAR-2026-12-19-000233",
+     "repository": "dumbjack/erdos-738-lean",
+     "commit": "c01d2030ce6c7541d08bf26ab0b5e8411e1a5fff",
+     "kernels": [
+      "con-ron",
+      "nanoda"
+     ],
+     "trust_level": "high",
+     "statement_review": "codex:gpt-6.2-sol (outcome neutral)",
+     "human_review": false
+    }
+   },
+   "spoken": "The Palomar registry registered Hong Haomiao's formalisation (dumbjack/erdos-738-lean) after replaying its proof through independent kernels; a language model judged the statement. This repository is pinned in this record. It is a machine check by a party other than the author, not a human reading of the statement.",
+   "finding_ids": [],
+   "gap_ids": [
+    "EG1"
+   ]
   }
  ],
  "findings": [],
@@ -126,10 +310,29 @@
    "audience": "briefing",
    "gap_id": "EG1",
    "title": "The Lean development has not been built or kernel-checked by anyone outside the claimant",
-   "status": "proposed",
+   "status": "resolved_learned",
    "opened_cycle": 0,
    "priority": 1,
-   "history": [],
+   "history": [
+    {
+     "cycle": "palomar-2026-12-16-000053",
+     "hypothesis": "a party other than the claimant has machine-checked a pinned development",
+     "before_data": false,
+     "result": "Palomar replayed RaphaelSteiner21/gyarfas-sumner at 403d60e through independent kernels and registered it (PALOMAR-2026-12-16-000053)"
+    },
+    {
+     "cycle": "palomar-2026-12-19-000233",
+     "hypothesis": "a party other than the claimant has machine-checked a pinned development",
+     "before_data": false,
+     "result": "Palomar replayed dumbjack/erdos-738-lean at c01d203 through independent kernels and registered it (PALOMAR-2026-12-19-000233)"
+    },
+    {
+     "cycle": "external-2026-12-28",
+     "hypothesis": "every pinned Lean development has an independent machine check",
+     "before_data": false,
+     "result": "every pinned Lean repository has a Palomar check; DEBRIEF defers to Palomar for machine checks; status -> resolved_learned"
+    }
+   ],
    "closes_with": [
     {
      "what": "a pre-registered rerun: fetch at the pinned commit, build, confirm no sorry or admit, print the axioms",
