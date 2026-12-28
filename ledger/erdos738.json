@@ -1,0 +1,314 @@
+{
+ "missions": [
+  {
+   "schema_version": "nm-debrief-v1",
+   "created_by": "DEBRIEF/tools/new_mission.py",
+   "created_at": "2026-12-28T03:34:35Z",
+   "mission_id": "erdos738-2026-12",
+   "pod": "DEBRIEF-math-erdos738",
+   "provenance": {
+    "source": "public record to 2026-12-28: the problem page, its proof-claims thread and the claimants' public artifacts, pinned in claim.yaml"
+   },
+   "audience": "briefing",
+   "title": "The claimed solution of Erdős Problem #738 (triangle-free graphs of infinite chromatic number and induced trees), resting on a claimed proof of the Gyárfás–Sumner conjecture",
+   "kind": "audit",
+   "protocol_version": "0.1.0",
+   "claim_rule_met": false,
+   "label": "Erdős #738",
+   "area": "Graph theory: chromatic number",
+   "rests_on": "a Lean certificate released by four named mathematicians without a written proof, and a short Lean bridge by a third party",
+   "pods": [
+    "DEBRIEF-math-erdos738"
+   ],
+   "began": "2026-12-28",
+   "status": "active",
+   "record_quality": "full_ledger",
+   "record_note": "Opened at tier zero: the claim and its artifacts are pinned, the gaps are drawn, nothing has been run or read by Nervous Machine.",
+   "record_limits": [
+    "Nothing in this record has been checked by Nervous Machine or by anyone independent of the claimants; every item is an open gap."
+   ],
+   "scope_limits": [
+    "Nervous Machine keeps score of the checks; it does not check the mathematics line by line.",
+    "Public record through 2026-12-28."
+   ],
+   "opening": {
+    "spoken": "This record covers the claimed solution of Erdős problem #738: what has been claimed, what it rests on, and what would have to be checked by whom."
+   },
+   "short_version": {
+    "spoken": "Gyárfás asked whether a triangle-free graph that needs infinitely many colours must contain every tree as an induced subgraph. In December 2026 Hodor, Illingworth, Micek and Steiner released a Lean certificate for the much broader Gyárfás–Sumner conjecture, saying every new idea in it came from language models and that their own written account is still to come. A third party then registered a short Lean bridge from that certificate to this problem. No written proof is public and no mathematician has put their name to a reading. Everything here is open."
+   },
+   "what_happened": {
+    "spoken": "The claim was pinned from the public record: the problem page, the proof-claims thread, and every artifact the claimants made public, by commit or hash. Nothing was run. The gaps that follow are the checks still owed."
+   },
+   "implications": {
+    "rely_on": [],
+    "do_not_rely_on": [
+     {
+      "spoken": "the claimed solution as settled; nothing in it has standing yet",
+      "finding_ids": []
+     }
+    ],
+    "stop": [],
+    "new": []
+   },
+   "certainty_statement": {
+    "spoken": "Nothing is certified or accepted. Every item is open."
+   },
+   "sources": [
+    {
+     "kind": "problem",
+     "ref": "https://www.erdosproblems.com/738"
+    },
+    {
+     "kind": "repo",
+     "ref": "github.com/RaphaelSteiner21/gyarfas-sumner at commit a6ddb25a09861a21d057407c49386b3de282a165 (2026-12-13); licence present; terms not read; 68 Lean files; has a lakefile"
+    },
+    {
+     "kind": "repo",
+     "ref": "github.com/dumbjack/erdos-738-lean at commit a986378924708f597fe8cacf87d49b0623c2efa6 (2026-12-21); licence present; terms not read; 4 Lean files; has a lakefile"
+    },
+    {
+     "kind": "formal statement (third party)",
+     "ref": "github.com/google-deepmind/formal-conjectures FormalConjectures/ErdosProblems/738.lean at 017f9f77ee753c7a00de0171c9f73a19832b4e89"
+    }
+   ]
+  }
+ ],
+ "cycles": [
+  {
+   "schema_version": "nm-debrief-v1",
+   "created_by": "DEBRIEF/tools/new_mission.py",
+   "created_at": "2026-12-28T03:34:35Z",
+   "mission_id": "erdos738-2026-12",
+   "pod": "DEBRIEF-math-erdos738",
+   "provenance": {
+    "source": "public record to 2026-12-28: the problem page, its proof-claims thread and the claimants' public artifacts, pinned in claim.yaml"
+   },
+   "audience": "briefing",
+   "cycle": 0,
+   "dated": "2026-12-13 to 2026-12-28",
+   "kind": "replay",
+   "preregistered": {
+    "question": "What is on the public record about this claim?",
+    "rule": "no look-ahead; each event dated by its first public posting; artifacts pinned by commit or hash",
+    "predictions": [],
+    "commit": null,
+    "before_data": false
+   },
+   "outcome": {
+    "verdict": "admitted",
+    "numbers": {
+     "claims": 2,
+     "artifacts": 2
+    }
+   },
+   "spoken": "The certificate repository of Hodor, Illingworth, Micek and Steiner reached its current commit. The certificate was registered with the Palomar registry. Hong Haomiao's bridge to this problem was registered with the Palomar registry. The problem database recorded a Lean formalisation; its status reads open, with Lean. formal-conjectures marks the statement solved and links the bridge. No written proof and no named reading is on the public record that this register could find.",
+   "finding_ids": [],
+   "gap_ids": [
+    "EG1",
+    "EG2",
+    "EG3",
+    "EG4"
+   ]
+  }
+ ],
+ "findings": [],
+ "gaps": [
+  {
+   "schema_version": "nm-debrief-v1",
+   "created_by": "DEBRIEF/tools/new_mission.py",
+   "created_at": "2026-12-28T03:34:35Z",
+   "mission_id": "erdos738-2026-12",
+   "pod": "DEBRIEF-math-erdos738",
+   "provenance": {
+    "source": "public record to 2026-12-28: the problem page, its proof-claims thread and the claimants' public artifacts, pinned in claim.yaml"
+   },
+   "audience": "briefing",
+   "gap_id": "EG1",
+   "title": "The Lean development has not been built or kernel-checked by anyone outside the claimant",
+   "status": "proposed",
+   "opened_cycle": 0,
+   "priority": 1,
+   "history": [],
+   "closes_with": [
+    {
+     "what": "a pre-registered rerun: fetch at the pinned commit, build, confirm no sorry or admit, print the axioms",
+     "kind": "rerun",
+     "external": true,
+     "who_could_act": "anyone with a machine and a few hours"
+    }
+   ],
+   "spoken": "The claimant reports a Lean development that compiles with standard axioms only. Nobody outside the claimant has reported building it.",
+   "ask": {
+    "spoken": "A rerun of the Lean build on an independent machine, written down first."
+   },
+   "expected_signal": "a rerun cycle reporting build exit status, the sorry/admit scan and the axiom list for the main theorem",
+   "resolution_by": "none registered"
+  },
+  {
+   "schema_version": "nm-debrief-v1",
+   "created_by": "DEBRIEF/tools/new_mission.py",
+   "created_at": "2026-12-28T03:34:35Z",
+   "mission_id": "erdos738-2026-12",
+   "pod": "DEBRIEF-math-erdos738",
+   "provenance": {
+    "source": "public record to 2026-12-28: the problem page, its proof-claims thread and the claimants' public artifacts, pinned in claim.yaml"
+   },
+   "audience": "briefing",
+   "gap_id": "EG2",
+   "title": "Do the formal statements say what the problem asks?",
+   "status": "proposed",
+   "opened_cycle": 0,
+   "priority": 2,
+   "history": [],
+   "closes_with": [
+    {
+     "what": "a machine comparison of the claimant's main theorem with the third-party formal statement Erdos738.erdos_738 in google-deepmind/formal-conjectures, then a human read of any difference",
+     "kind": "trace",
+     "external": true,
+     "who_could_act": "anyone who can read Lean; the two statements are public"
+    },
+    {
+     "what": "two independent mathematicians read the formal statement against the problem as posed and sign, or refuse",
+     "kind": "read",
+     "external": true,
+     "who_could_act": "a mathematician in the problem's area, about an hour with a reading guide"
+    }
+   ],
+   "spoken": "A Lean check establishes that the formal statement follows from its hypotheses. Whether that formal statement is the problem Erdős posed is a separate question that a person has to answer. A third-party formalization of the problem statement exists, so part of this can be compared by machine.",
+   "ask": {
+    "spoken": "A reading of the formal statement against the problem as posed, by someone who did not write it."
+   },
+   "expected_signal": "a trace cycle and two signed read cycles, or a refusal naming the difference",
+   "resolution_by": "none registered"
+  },
+  {
+   "schema_version": "nm-debrief-v1",
+   "created_by": "DEBRIEF/tools/new_mission.py",
+   "created_at": "2026-12-28T03:34:35Z",
+   "mission_id": "erdos738-2026-12",
+   "pod": "DEBRIEF-math-erdos738",
+   "provenance": {
+    "source": "public record to 2026-12-28: the problem page, its proof-claims thread and the claimants' public artifacts, pinned in claim.yaml"
+   },
+   "audience": "briefing",
+   "gap_id": "EG3",
+   "title": "No independent mathematician has reported reading the proof, and there is no referee report",
+   "status": "proposed",
+   "opened_cycle": 0,
+   "priority": 3,
+   "history": [],
+   "closes_with": [
+    {
+     "what": "a read cycle by a mathematician in the area who is not an author, signing or refusing each main step",
+     "kind": "read",
+     "external": true,
+     "who_could_act": "a mathematician in the problem's area"
+    },
+    {
+     "what": "a referee report or journal acceptance, recorded by date",
+     "kind": "measurement",
+     "external": true,
+     "who_could_act": "a journal; the record notes the date when it happens"
+    }
+   ],
+   "spoken": "The claim is listed on the problem's page, which states that appearing there is no guarantee of correctness and that nobody associated with the site has examined it. No independent reading is on the public record.",
+   "ask": {
+    "spoken": "Someone in the field reads it and says, under their name, what holds and what does not."
+   },
+   "expected_signal": "a signed or refused read cycle; a dated referee report",
+   "resolution_by": "none registered"
+  },
+  {
+   "schema_version": "nm-debrief-v1",
+   "created_by": "DEBRIEF/tools/new_mission.py",
+   "created_at": "2026-12-28T03:34:35Z",
+   "mission_id": "erdos738-2026-12",
+   "pod": "DEBRIEF-math-erdos738",
+   "provenance": {
+    "source": "public record to 2026-12-28: the problem page, its proof-claims thread and the claimants' public artifacts, pinned in claim.yaml"
+   },
+   "audience": "briefing",
+   "gap_id": "EG4",
+   "title": "There is no written proof of the Gyárfás–Sumner conjecture to read",
+   "status": "proposed",
+   "opened_cycle": 0,
+   "priority": 4,
+   "history": [],
+   "closes_with": [
+    {
+     "what": "the authors' written exposition, recorded by date when it is made public",
+     "kind": "measurement",
+     "external": true,
+     "who_could_act": "Hodor, Illingworth, Micek and Steiner"
+    }
+   ],
+   "spoken": "The four authors have released a Lean certificate only, and say their own written account is in preparation. Until it exists, a mathematician can read what the formal statement says but not why it holds.",
+   "ask": {
+    "spoken": "the authors' written exposition, recorded by date when it is made public"
+   },
+   "expected_signal": "a dated public write-up, which opens the reading gap in full",
+   "resolution_by": "none registered"
+  }
+ ],
+ "anomalies": [],
+ "background": [
+  {
+   "schema_version": "nm-debrief-v1",
+   "created_by": "DEBRIEF/tools/new_mission.py",
+   "created_at": "2026-12-28T03:34:35Z",
+   "mission_id": "erdos738-2026-12",
+   "pod": "DEBRIEF-math-erdos738",
+   "provenance": {
+    "source": "public record to 2026-12-28: the problem page, its proof-claims thread and the claimants' public artifacts, pinned in claim.yaml"
+   },
+   "audience": "briefing",
+   "term": "Erdős Problem #738",
+   "spoken": "If a graph has infinite chromatic number and contains no triangle, must it contain every finite tree as an induced subgraph? The Gyárfás–Sumner conjecture is the finite statement behind it: for every tree T and every k, graphs with no induced copy of T and no complete subgraph on k vertices have bounded chromatic number.",
+   "source": "https://www.erdosproblems.com/738"
+  },
+  {
+   "schema_version": "nm-debrief-v1",
+   "created_by": "DEBRIEF/tools/new_mission.py",
+   "created_at": "2026-12-28T03:34:35Z",
+   "mission_id": "erdos738-2026-12",
+   "pod": "DEBRIEF-math-erdos738",
+   "provenance": {
+    "source": "public record to 2026-12-28: the problem page, its proof-claims thread and the claimants' public artifacts, pinned in claim.yaml"
+   },
+   "audience": "briefing",
+   "term": "Proof claims on erdosproblems.com",
+   "spoken": "The site lets anyone list a claimed proof. Its own text says that appearing there is no guarantee of correctness and does not mean anyone associated with the site has examined it. A listed claim is where checking starts, not where it ends.",
+   "source": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-16-000053"
+  },
+  {
+   "schema_version": "nm-debrief-v1",
+   "created_by": "DEBRIEF/tools/new_mission.py",
+   "created_at": "2026-12-28T03:34:35Z",
+   "mission_id": "erdos738-2026-12",
+   "pod": "DEBRIEF-math-erdos738",
+   "provenance": {
+    "source": "public record to 2026-12-28: the problem page, its proof-claims thread and the claimants' public artifacts, pinned in claim.yaml"
+   },
+   "audience": "briefing",
+   "term": "The claim by Jędrzej Hodor, Freddie Illingworth, Piotr Micek and Raphael Steiner",
+   "spoken": "The authors say they have worked on the Gyárfás–Sumner conjecture since October 2026 with language models under their high-level guidance. What they have released is a Lean certificate that a formal deduction exists. They commit to digesting it, writing their own account and giving talks. The source manuscript is listed as private.",
+   "source": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-16-000053"
+  },
+  {
+   "schema_version": "nm-debrief-v1",
+   "created_by": "DEBRIEF/tools/new_mission.py",
+   "created_at": "2026-12-28T03:34:35Z",
+   "mission_id": "erdos738-2026-12",
+   "pod": "DEBRIEF-math-erdos738",
+   "provenance": {
+    "source": "public record to 2026-12-28: the problem page, its proof-claims thread and the claimants' public artifacts, pinned in claim.yaml"
+   },
+   "audience": "briefing",
+   "term": "The claim by Hong Haomiao",
+   "spoken": "A short Lean development that passes from the finite Gyárfás–Sumner statement to this problem by the de Bruijn– Erdős compactness argument: a graph of infinite chromatic number has finite induced subgraphs needing arbitrarily many colours, these are triangle-free, and so one of them contains the tree. The maintainer writes that he relies on the reported mechanical checks, has not independently reviewed the mathematical argument, and does not claim to understand the full argument.",
+   "source": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000233"
+  }
+ ],
+ "sessions": []
+}
